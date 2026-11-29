@@ -5,7 +5,7 @@
 <p>At any given moment, you might catch me wearing any (or all) of the following hats: knowledge manager, technical writer, product manager, musician, builder, dad.
 </p>
 
-<p>I am a builder at heart. I build anything from knowledge bases and the AI agents that answer from them, plugins and automated workflows that help me remove the proverbial wheat (meaningful, creative work) from the chaff (grunt work, copy-pasting, formatting), audio plugins, guitar and bass effects pedals, Legos. 
+<p>I am a builder at heart. I build anything from knowledge bases and the AI agents that answer from them, plugins and automated workflows that help me separate the proverbial wheat (meaningful, creative work) from the chaff (grunt work, copy-pasting, formatting), audio plugins, guitar and bass effects pedals, Legos. 
 </p>
 
 </div>
